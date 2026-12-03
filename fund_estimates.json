@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T06:17:03",
+  "updatedAt": "2026-12-03T18:06:52",
   "generatedBy": "github-action",
   "funds": {
     "377240": {
@@ -11,9 +11,13 @@
       "isQDII": false,
       "isToday": true,
       "isOfficial": false,
-      "estNav": 7.2078,
-      "estChgPct": 1.24,
-      "estChgAmt": 0.0881
+      "estNav": 7.1713,
+      "estChgPct": -0.51,
+      "estChgAmt": -0.0365,
+      "stockPct": 100.0,
+      "topWeightSum": 90.98,
+      "holdingsCount": 52,
+      "estTime": "2026-12-03 18:07"
     },
     "000979": {
       "code": "000979",
@@ -24,9 +28,13 @@
       "isQDII": false,
       "isToday": true,
       "isOfficial": false,
-      "estNav": 3.104,
-      "estChgPct": 1.5,
-      "estChgAmt": 0.046
+      "estNav": 3.0832,
+      "estChgPct": -0.67,
+      "estChgAmt": -0.0208,
+      "stockPct": 100.0,
+      "topWeightSum": 74.59,
+      "holdingsCount": 20,
+      "estTime": "2026-12-03 18:08"
     }
   }
 }
