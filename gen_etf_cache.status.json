@@ -1,12 +1,12 @@
 {
- "date": "2026-12-07",
+ "date": "2026-12-08",
  "source": "eastmoney",
  "coverage": 6,
  "ok": true,
  "error": null,
- "windowDays": 147,
- "netAmtToday": 22.689,
- "netShareToday": -1.502,
+ "windowDays": 148,
+ "netAmtToday": 100.824,
+ "netShareToday": 25.758,
  "available": [
   "510050",
   "510300",
