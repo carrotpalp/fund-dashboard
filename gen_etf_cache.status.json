@@ -1,19 +1,10 @@
 {
- "date": "2026-12-09",
- "source": "precomputed",
- "coverage": 6,
+ "date": "2026-12-12",
+ "source": null,
+ "coverage": 0,
  "ok": true,
- "error": null,
- "windowDays": 149,
- "netAmtToday": 104.508,
- "netShareToday": 31.834,
- "available": [
-  "510050",
-  "510300",
-  "510500",
-  "512100",
-  "588000",
-  "159915"
- ],
- "missing": []
+ "error": "weekend-skip",
+ "windowDays": 0,
+ "netAmtToday": null,
+ "netShareToday": null
 }
