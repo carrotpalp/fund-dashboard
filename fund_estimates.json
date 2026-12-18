@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T20:31:26",
+  "updatedAt": "2026-12-18T22:54:18",
   "generatedBy": "github-action",
   "funds": {
     "377240": {
@@ -18,20 +18,17 @@
     },
     "000979": {
       "code": "000979",
-      "name": "景顺长城沪港深精选股票A",
-      "nav": 2.902,
-      "prevNav": 2.867,
-      "navDate": "2026-12-17",
+      "name": "",
+      "nav": 2.874,
+      "prevNav": 2.902,
+      "navDate": "2026-12-18",
       "isQDII": false,
       "isToday": true,
-      "isOfficial": false,
-      "estNav": 2.8508,
-      "estChgPct": -1.76,
-      "estChgAmt": -0.0512,
-      "stockPct": 100.0,
-      "topWeightSum": 74.59,
-      "holdingsCount": 20,
-      "estTime": "2026-12-18 20:31"
+      "estNav": 2.874,
+      "estChgPct": -0.9649,
+      "estChgAmt": -0.028,
+      "isOfficial": true,
+      "estTime": "2026-12-18"
     }
   }
 }
