@@ -1,23 +1,20 @@
 {
-  "updatedAt": "2026-12-18T14:06:01",
+  "updatedAt": "2026-12-18T20:31:26",
   "generatedBy": "github-action",
   "funds": {
     "377240": {
       "code": "377240",
-      "name": "摩根新兴动力混合A",
-      "nav": 6.8391,
-      "prevNav": 6.7752,
-      "navDate": "2026-12-17",
+      "name": "",
+      "nav": 6.7383,
+      "prevNav": 6.8391,
+      "navDate": "2026-12-18",
       "isQDII": false,
       "isToday": true,
-      "isOfficial": false,
-      "estNav": 6.6669,
-      "estChgPct": -2.52,
-      "estChgAmt": -0.1722,
-      "stockPct": 100.0,
-      "topWeightSum": 90.98,
-      "holdingsCount": 52,
-      "estTime": "2026-12-18 14:10"
+      "estNav": 6.7383,
+      "estChgPct": -1.4739,
+      "estChgAmt": -0.1008,
+      "isOfficial": true,
+      "estTime": "2026-12-18"
     },
     "000979": {
       "code": "000979",
@@ -28,9 +25,13 @@
       "isQDII": false,
       "isToday": true,
       "isOfficial": false,
-      "estNav": 2.902,
-      "estChgPct": 1.22,
-      "estChgAmt": 0.035
+      "estNav": 2.8508,
+      "estChgPct": -1.76,
+      "estChgAmt": -0.0512,
+      "stockPct": 100.0,
+      "topWeightSum": 74.59,
+      "holdingsCount": 20,
+      "estTime": "2026-12-18 20:31"
     }
   }
 }
