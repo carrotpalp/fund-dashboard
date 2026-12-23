@@ -1,40 +1,34 @@
 {
-  "updatedAt": "2026-12-23T14:48:40",
+  "updatedAt": "2026-12-23T22:25:34",
   "generatedBy": "github-action",
   "funds": {
     "377240": {
       "code": "377240",
-      "name": "摩根新兴动力混合A",
-      "nav": 6.4535,
-      "prevNav": 6.7477,
-      "navDate": "2026-12-22",
+      "name": "",
+      "nav": 6.2454,
+      "prevNav": 6.4535,
+      "navDate": "2026-12-23",
       "isQDII": false,
       "isToday": true,
-      "isOfficial": false,
-      "estNav": 6.1679,
-      "estChgPct": -4.43,
-      "estChgAmt": -0.2856,
-      "stockPct": 100.0,
-      "topWeightSum": 90.98,
-      "holdingsCount": 52,
-      "estTime": "2026-12-23 14:49"
+      "estNav": 6.2454,
+      "estChgPct": -3.2246,
+      "estChgAmt": -0.2081,
+      "isOfficial": true,
+      "estTime": "2026-12-23"
     },
     "000979": {
       "code": "000979",
-      "name": "景顺长城沪港深精选股票A",
-      "nav": 2.73,
-      "prevNav": 2.869,
-      "navDate": "2026-12-22",
+      "name": "",
+      "nav": 2.644,
+      "prevNav": 2.73,
+      "navDate": "2026-12-23",
       "isQDII": false,
       "isToday": true,
-      "isOfficial": false,
-      "estNav": 2.5326,
-      "estChgPct": -7.23,
-      "estChgAmt": -0.1974,
-      "stockPct": 100.0,
-      "topWeightSum": 74.59,
-      "holdingsCount": 20,
-      "estTime": "2026-12-23 14:49"
+      "estNav": 2.644,
+      "estChgPct": -3.1502,
+      "estChgAmt": -0.086,
+      "isOfficial": true,
+      "estTime": "2026-12-23"
     }
   }
 }
