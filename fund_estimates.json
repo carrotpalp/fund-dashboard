@@ -1,5 +1,34 @@
 {
-  "updatedAt": "2026-12-24T14:57:02",
+  "updatedAt": "2026-12-24T22:38:38",
   "generatedBy": "github-action",
-  "funds": {}
+  "funds": {
+    "377240": {
+      "code": "377240",
+      "name": "",
+      "nav": 6.2833,
+      "prevNav": 6.2454,
+      "navDate": "2026-12-24",
+      "isQDII": false,
+      "isToday": true,
+      "estNav": 6.2833,
+      "estChgPct": 0.6068,
+      "estChgAmt": 0.0379,
+      "isOfficial": true,
+      "estTime": "2026-12-24"
+    },
+    "000979": {
+      "code": "000979",
+      "name": "",
+      "nav": 2.668,
+      "prevNav": 2.644,
+      "navDate": "2026-12-24",
+      "isQDII": false,
+      "isToday": true,
+      "estNav": 2.668,
+      "estChgPct": 0.9077,
+      "estChgAmt": 0.024,
+      "isOfficial": true,
+      "estTime": "2026-12-24"
+    }
+  }
 }
