@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-28T18:55:11.597+08:00",
+  "generatedAt": "2026-12-29T16:28:31.589+08:00",
   "source": "eastmoney push2delay (server snapshot, regenerated daily)",
-  "median": -0.0064,
-  "up": 931,
-  "dn": 1707,
-  "flat": 63,
-  "total": 2701,
-  "upPct": 34.5,
-  "totAmt": 553358120394.7098
+  "median": 0.0068000000000000005,
+  "up": 2661,
+  "dn": 1309,
+  "flat": 105,
+  "total": 4075,
+  "upPct": 65.3,
+  "totAmt": 894330488133.0491
 }
