@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T02:53:50",
+  "updatedAt": "2026-12-29T15:50:21",
   "generatedBy": "github-action",
   "funds": {
     "377240": {
@@ -11,9 +11,13 @@
       "isQDII": false,
       "isToday": true,
       "isOfficial": false,
-      "estNav": 6.1316,
-      "estChgPct": 0.44,
-      "estChgAmt": 0.0269
+      "estNav": 6.2538,
+      "estChgPct": 1.99,
+      "estChgAmt": 0.1222,
+      "stockPct": 100.0,
+      "topWeightSum": 90.98,
+      "holdingsCount": 52,
+      "estTime": "2026-12-29 15:51"
     },
     "000979": {
       "code": "000979",
