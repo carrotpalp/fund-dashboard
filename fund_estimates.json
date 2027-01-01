@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T00:07:54",
+  "updatedAt": "2027-01-02T00:33:37",
   "generatedBy": "github-action",
   "funds": {
     "377240": {
@@ -17,7 +17,7 @@
       "stockPct": 100.0,
       "topWeightSum": 69.96,
       "holdingsCount": 17,
-      "estTime": "2027-01-02 00:08"
+      "estTime": "2027-01-02 00:34"
     },
     "000979": {
       "code": "000979",
@@ -34,7 +34,7 @@
       "stockPct": 100.0,
       "topWeightSum": 67.58,
       "holdingsCount": 10,
-      "estTime": "2027-01-02 00:08"
+      "estTime": "2027-01-02 00:34"
     }
   }
 }
